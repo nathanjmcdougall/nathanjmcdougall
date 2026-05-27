@@ -1,16 +1,25 @@
-## Hi there 👋
+Data scientist at [Tonkin + Taylor](https://www.tonkintaylor.com/nz/), New Zealand.
 
-<!--
-**nathanjmcdougall/nathanjmcdougall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/usethis-python/usethis-python">
+  <img src="https://raw.githubusercontent.com/usethis-python/usethis-python/refs/heads/main/docs/logo.svg" height="40" alt="usethis-python">
+</a>
 
-Here are some ideas to get you started:
+_A CLI for declaratively configuring Python projects_
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/tonkintaylor/rastr">
+  <img src="https://raw.githubusercontent.com/tonkintaylor/rastr/refs/heads/develop/docs/logo.svg" height="40" alt="rastr">
+</a>
+
+_A high level raster datatype library for Python_
+
+<a href="https://github.com/rstudio/pins-python">
+  <img src="https://raw.githubusercontent.com/rstudio/pins-python/refs/heads/main/docs/logo.png" height="55" alt="pins-python">
+</a>
+
+I'm a big fan of the [Posit pins](https://rstudio.github.io/pins-python/) ecosystem for lightweight data version control in R + Python.
+
+<a href="https://github.com/tonkintaylor/geopins">
+  <img src="https://raw.githubusercontent.com/tonkintaylor/geopins/refs/heads/develop/docs/logo.svg" height="55" alt="geopins">
+</a>
+
+`geopins` provides GIS drivers for Python `pins`.
