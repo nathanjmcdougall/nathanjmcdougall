@@ -1,5 +1,3 @@
-Data scientist at [Tonkin + Taylor](https://www.tonkintaylor.com/nz/), New Zealand.
-
 <a href="https://github.com/usethis-python/usethis-python">
   <img src="https://raw.githubusercontent.com/usethis-python/usethis-python/refs/heads/main/docs/logo.svg" height="40" alt="usethis-python">
 </a>
